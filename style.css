@@ -1,0 +1,73 @@
+QMainWindow {
+    background-color: #f0f2f5;
+}
+
+QLabel {
+    font-size: 13px;
+    color: #333333;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+QLineEdit, QComboBox {
+    padding: 8px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    background-color: #ffffff;
+    font-size: 13px;
+}
+
+QLineEdit:focus, QComboBox:focus {
+    border: 1px solid #80bdff;
+}
+
+QPushButton {
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 13px;
+    color: white;
+}
+
+#tombolSimpan {
+    background-color: #0d6efd;
+    border: 1px solid #0d6efd;
+}
+
+#tombolSimpan:hover {
+    background-color: #0b5ed7;
+}
+
+#tombolHapus {
+    background-color: #dc3545;
+    border: 1px solid #dc3545;
+}
+
+#tombolHapus:hover {
+    background-color: #bb2d3b;
+}
+
+#tombolClear {
+    background-color: #6c757d;
+    border: 1px solid #6c757d;
+}
+
+#tombolClear:hover {
+    background-color: #5c636a;
+}
+
+QTableWidget {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    gridline-color: #ebedef;
+    font-size: 13px;
+}
+
+QHeaderView::section {
+    background-color: #f8f9fa;
+    padding: 6px;
+    border: 1px solid #dee2e6;
+    font-weight: bold;
+    color: #495057;
+}
